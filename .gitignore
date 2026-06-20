@@ -1,0 +1,6 @@
+data/
+logs/
+*.log
+*.csv
+*.xlsx
+__pycache__/
